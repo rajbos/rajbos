@@ -17,7 +17,7 @@ jobs:
       contents: write # needed to be able to post the RSS updates
     steps:
       - name: Harden the runner (Audit all outbound calls)
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           disable-sudo: true
           egress-policy: block
@@ -29,7 +29,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         
       - name: Pull in last 5 blog posts
-        uses: rajbos-actions/blog-post-workflow@6da0638f66000902e4eb30ce05ed6a9d160c0c05 # master
+        uses: rajbos-actions/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
         with:
           feed_list: "https://devopsjournal.io/blog/atom.xml"
           max_post_count: 5
