@@ -16,6 +16,16 @@ You can [sponsor me](https://github.com/sponsors/rajbos/) using GitHub sponsors 
 
 <hr/>
 
+## 🛠️ What I build
+- [GitHub Actions governance](https://github.com/gh-actions-governance) - tools for governing GitHub Actions.
+- [Developer tooling](https://github.com/devops-actions) - actions for DevOps workflows.
+- [Alternative GitHub Actions Marketplace](https://github.com/devops-actions/alternative-github-actions-marketplace) - a marketplace with additional information and filtering.
+- [AI Engineering Fluency](https://github.com/rajbos/ai-engineering-fluency) - insights into AI usage in editors and CLIs.
+- [DevEx Metrics](https://github.com/devex-metrics) - projects focused on developer experience metrics.
+- [Rob's best practices](https://github.com/rajbos/dotfiles/blob/main/robs-projects-and-practices.md) - projects and practices I use.
+
+<hr/>
+
 ## 🍵 Latest blog posts
 <!-- BLOG-POST-LIST:START -->
 - [My flow through Copilot - Azure Heroes](https://devopsjournal.io/blog/2026/10/06/Azure-Heroes-My-flow-through-Copilot)
