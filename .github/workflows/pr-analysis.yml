@@ -131,7 +131,7 @@ jobs:
           fi
 
       - name: Run PR analysis with charts
-        uses: devops-actions/github-copilot-pr-analysis@a32a2170ed15148dada014bd200a9ee68f922a8c # v0.0.6
+        uses: devops-actions/github-copilot-pr-analysis@cdc77fbfd7b0a4af801b774b43571adff3b7997a # v1.0.0
         with:
           github_token: ${{ secrets.GH_PAT }}
           output_format: ${{ github.event.inputs.output_format || 'json' }}
